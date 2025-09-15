@@ -17,10 +17,10 @@ public class Hollow_Rectangle {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.println("Enter total no. of rows: ");
+        System.out.print("Enter total no. of rows: ");
         int totalRows = input.nextInt();
 
-        System.out.println("Enter total no. of Columns: ");
+        System.out.print("Enter total no. of Columns: ");
         int totalCols = input.nextInt();
 
         hollowRectangle(totalRows, totalCols);
